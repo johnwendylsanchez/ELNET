@@ -1,0 +1,7 @@
+C:\Users\zz102\Desktop\conEmployee\conEmployee\bin\Debug\conEmployee.exe.config
+C:\Users\zz102\Desktop\conEmployee\conEmployee\bin\Debug\conEmployee.exe
+C:\Users\zz102\Desktop\conEmployee\conEmployee\bin\Debug\conEmployee.pdb
+C:\Users\zz102\Desktop\conEmployee\conEmployee\obj\Debug\conEmployee.csproj.AssemblyReference.cache
+C:\Users\zz102\Desktop\conEmployee\conEmployee\obj\Debug\conEmployee.csproj.CoreCompileInputs.cache
+C:\Users\zz102\Desktop\conEmployee\conEmployee\obj\Debug\conEmployee.exe
+C:\Users\zz102\Desktop\conEmployee\conEmployee\obj\Debug\conEmployee.pdb

@@ -1,0 +1,14 @@
+C:\Users\zz102\Desktop\conShape\conShape\bin\Debug\conShape.exe.config
+C:\Users\zz102\Desktop\conShape\conShape\bin\Debug\conShape.exe
+C:\Users\zz102\Desktop\conShape\conShape\bin\Debug\conShape.pdb
+C:\Users\zz102\Desktop\conShape\conShape\obj\Debug\conShape.csproj.AssemblyReference.cache
+C:\Users\zz102\Desktop\conShape\conShape\obj\Debug\conShape.csproj.CoreCompileInputs.cache
+C:\Users\zz102\Desktop\conShape\conShape\obj\Debug\conShape.exe
+C:\Users\zz102\Desktop\conShape\conShape\obj\Debug\conShape.pdb
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\bin\Debug\conShape.exe.config
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\bin\Debug\conShape.exe
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\bin\Debug\conShape.pdb
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\obj\Debug\conShape.csproj.AssemblyReference.cache
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\obj\Debug\conShape.csproj.CoreCompileInputs.cache
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\obj\Debug\conShape.exe
+C:\Users\ZZ140\Desktop\ELNET\conShape\conShape\conShape\obj\Debug\conShape.pdb
